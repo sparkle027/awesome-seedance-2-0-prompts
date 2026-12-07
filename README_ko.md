@@ -112,7 +112,7 @@ curl --request POST "https://gptproto.com/api/v3/doubao/doubao-seedance-2-0-2601
 
 | 📝 엄선된 프롬프트 | 📚 Total prompts | 🎬 모델 | 🔄 마지막 업데이트 |
 |:---:|:---:|:---:|:---:|
-| **98** | **98** | **Seedance 2.0** | **2026-12-06 22:41:02.867 UTC** |
+| **98** | **98** | **Seedance 2.0** | **2026-12-07 06:58:41.559 UTC** |
 
 </div>
 
