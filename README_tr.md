@@ -112,7 +112,7 @@ curl --request POST "https://gptproto.com/api/v3/doubao/doubao-seedance-2-0-2601
 
 | 📝 Derlenmiş istemler | 📚 Total prompts | 🎬 Model | 🔄 Son güncelleme |
 |:---:|:---:|:---:|:---:|
-| **98** | **98** | **Seedance 2.0** | **2026-12-29 22:02:58.378 UTC** |
+| **98** | **98** | **Seedance 2.0** | **2026-12-30 05:30:19.211 UTC** |
 
 </div>
 
